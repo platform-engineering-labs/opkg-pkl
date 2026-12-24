@@ -2,10 +2,15 @@ amends "orbital:/opkg.pkl"
 
 import "pkl:semver"
 
+// Pkl, as an Orbital package. The program is Apple's, as it is released:
+// nothing is built here. See the justfile.
+//
+//   VERSION=0.33.2 ops opkg build Opkgfile --os linux --arch arm64 --target-path dist/linux-arm64
+
 name = "pkl"
-version =  semver.Version(read("env:VERSION"))
+version = semver.Version(read("env:VERSION"))
 publisher = "platform.engineering"
 originator = "pkl-lang.org"
-license = "Apache 2.0"
-summary = "pkl configuration as code language"
+license = "Apache-2.0"
+summary = "pkl - configuration as code language"
 description = "Configuration that is Programmable, Scalable, and Safe"
